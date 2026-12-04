@@ -32,6 +32,7 @@ This folder (`SurfelSoup_v1`) contains the core model and evaluation/training sc
 - `test.py`: geometry compression evaluation script (includes reconstruction and PSNR computation).
 - `trainer.py`: model training and validation script.
 - `trainer.sh`: recommended SLURM/Singularity training launcher.
+- `gen_ply_per_frame.py`: a script that samples a point cloud from a mesh.
 
 ### Tested Environment
 
